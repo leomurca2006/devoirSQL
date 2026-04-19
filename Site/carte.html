@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Swiper demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+      <link rel="stylesheet" href="style.css">
+
+  <!-- Demo styles -->
+   <body>
+    <title>
+        Cartes à collectionner LOL
+    </title>
+    
+         <ul class="menu">
+    <li><a class="menuItem" href="#">Ma collection</a></li>
+    <li><a class="menuItem" href="#">Profil</a></li>
+    <li><a class="menuItem" href="#">ADC</a></li>
+    <li><a class="menuItem" href="#">Support</a></li>
+    <li><a class="menuItem" href="#">Midlanner</a></li>
+    <li><a class="menuItem" href="#">Jungler</a></li>
+    <li><a class="menuItem" href="#">Toplanner</a></li>
+    <li><a class="menuItem" href="#">Connecter</a></li>
+    <li><a class="menuItem" href="#">Nous contacter</a></li>
+    <li><a class="menuItem" href="#">Nos Réseaux</a></li>
+  </ul>
+  <button class="hamburger">
+    <!-- material icons https://material.io/resources/icons/ -->
+    <i class="menuIcon material-icons">menu</i>
+    <i class="closeIcon material-icons">close</i>
+  </button>
+        <button class="ChangementDeMode ">dark mode</button>
+        <header>
+            <article class="presentation-section"><!--permet de regrouiper le header pour leur appliquer des paramètre identiques -->
+    <div class="logo">
+    <img src="Bon-logo-Lol.png" alt="Logo de LOL" style="width: 75px;height: 75;">
+    </div>
+        <div class="Titre_du_site">
+            <h1>
+                LOL c'est bien
+            </h1>
+        </div>
+        <div class="barre-de-recherche"><!--permet de rechercher-->
+            <input type="text" placeholder="Search..">
+        </div>
+        </article>
+        <article class="Menu-déroulant"><!--Trier les différentes catégories du site-->
+            <div class="topnav">
+                <div class="Ma-collection">
+                   <a href="index.html">Ma collection</a>   
+                </div>
+                <div class="Profil">
+  <a class="active" href="page-profil.html">Profil</a>
+  </div>
+ <div class="ADC">
+    <img src="Logo adc.png" alt="Logo ADC" style="width: 30px;height: 30px;">
+  <a href="ADC.html">ADC</a>
+  </div>
+  <div class="Support">
+    <img src="Logo support.png" alt="Logo support" style="width: 30px;height: 30px;">
+  <a href="Support.html">Support</a>
+  </div>
+  <div class="Midlanner">
+    <img src="Logo midlanner LOL.png" alt="Logo Midlanner" style="width: 30px;height: 30px;">
+    <a href="Midlanner.html">Midlanner</a>
+    </div>
+    <div class="Jungler">
+    <img src="Logo jungler lol.jpeg" alt="Logo Midlanner" style="width: 30px;height: 30px;">
+    <a href="Jungler.html">Jungler</a>
+    </div>
+    <div class="Toplanner">
+    <img src="Logo toplane Lol.jpg" alt="Logo Midlanner" style="width: 30px;height: 30px;">
+    <a href="Toplanner.html">Toplanner</a>
+    </div>
+    <div class="Connecter">
+    <a href="Connecter.html">Connecter</a>
+    </div>
+    <div class="Nous-contacter">
+    <a href="Nous-contacter.html">Nous contacter</a>
+    </div>
+    <div class="Nos-réseaux">
+    <a href="Nos-réseaux.html">Nos réseaux</a>
+    </div>
+    <div class="API">
+    <a href="api.php">Autres</a>
+    </div>
+    </div>
+        </article>
+  <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #000;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #fff;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper {
+      width: 240px;
+      height: 320px;
+    } 
+
+    .swiper-slide {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .swiper-slide:nth-child(1n) {
+      background-image: url(smolder.png);
+    }
+
+    .swiper-slide:nth-child(2n) {
+      background-image: url(pantheon.png);
+    }
+
+    .swiper-slide:nth-child(3n) {
+      background-image: url(aatroxcarte.png);
+    }
+
+    .swiper-slide:nth-child(4n) {
+      background-image: url(yasuocarte.png);
+    }
+
+    .swiper-slide:nth-child(5n) {
+      background-image: url(ahricarte.png);
+    }
+
+    .swiper-slide:nth-child(6n) {
+      background-image: url(galiocarte.png);
+    }
+
+    .swiper-slide:nth-child(7n) {
+      background-image: url(sorakacarte.png);
+    }
+
+    .swiper-slide:nth-child(8n) {
+      background-image: url(wukoongcarte.png);
+    }
+
+    .swiper-slide:nth-child(9n) {
+      background-image: url(fioracarte.png);
+    }
+
+    .swiper-slide:nth-child(10n) {
+      background-image: url(taric.png);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Swiper -->
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">Smolder</div>
+      <div class="swiper-slide">Pantheon</div>
+      <div class="swiper-slide">Aatrox</div>
+      <div class="swiper-slide">Yasuo</div>
+      <div class="swiper-slide">Ahri</div>
+      <div class="swiper-slide">Galio</div>
+      <div class="swiper-slide">Soraka</div>
+      <div class="swiper-slide">Wukong</div>
+      <div class="swiper-slide">Fiora</div>
+      <div class="swiper-slide">taric</div>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      effect: "cards",
+      grabCursor: true,
+    });
+  </script>
+  
+</body>
+
+</html>
